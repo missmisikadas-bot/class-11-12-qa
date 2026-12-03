@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VidyaVault — Class 11 & 12 All Questions & Answers</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-slide { animation: fadeSlide 0.2s ease-out forwards; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+          <i data-lucide="book-open-check" class="w-5 h-5"></i>
+        </div>
+        <div class="truncate">
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-white truncate">VidyaVault Q&amp;A</h1>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block">Class 11 &amp; 12 Complete Study Bank</p>
+        </div>
+      </div>
+
+      <!-- Class Switcher (Desktop) -->
+      <div class="hidden md:flex items-center bg-slate-100 dark:bg-slate-800 p-1 rounded-xl border border-slate-200 dark:border-slate-700" role="group" aria-label="Class filter">
+        <button data-class="all" class="class-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all">All</button>
+        <button data-class="11" class="class-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all">Class 11</button>
+        <button data-class="12" class="class-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all">Class 12</button>
+      </div>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-bookmarks-filter" title="Saved Bookmarks" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+          <i data-lucide="bookmark" class="w-4 h-4 text-amber-500"></i>
+          <span class="hidden sm:inline">Saved</span>
+          <span id="bookmark-count" class="px-1.5 py-0.5 text-[10px] font-bold rounded-full bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">0</span>
+        </button>
+
+        <button id="btn-open-add" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition-colors">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">Add Q&amp;A</span>
+        </button>
+
+        <button id="btn-theme" title="Toggle Dark Mode" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors" aria-label="Toggle theme">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- Overview & Progress Banner -->
+    <section class="rounded-2xl bg-gradient-to-br from-indigo-600 via-indigo-700 to-violet-700 text-white p-5 sm:p-6 shadow-md">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1.5">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 text-xs font-medium backdrop-blur-sm">
+            <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+            <span>NCERT &amp; Board Exam Ready</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Class 11 &amp; 12 Questions &amp; Answers</h2>
+          <p class="text-xs sm:text-sm text-indigo-100 max-w-xl">Search chapter-wise MCQs, short answers, numericals, and long board questions. Practice in Quiz Mode or add your own notes.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <div class="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2.5 border border-white/15 min-w-[130px]">
+            <div class="text-[11px] text-indigo-100 font-medium">Mastered Progress</div>
+            <div class="flex items-baseline gap-1.5 mt-0.5">
+              <span id="mastered-count" class="text-lg font-bold">0</span>
+              <span class="text-xs text-indigo-200">/ <span id="total-count">0</span> Qs</span>
+            </div>
+            <div class="w-full h-1.5 bg-white/20 rounded-full mt-1.5 overflow-hidden">
+              <div id="mastered-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <button id="btn-quiz-mode" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white text-indigo-700 hover:bg-indigo-50 font-semibold text-xs sm:text-sm shadow-sm transition-all">
+            <i data-lucide="zap" class="w-4 h-4 text-amber-500"></i>
+            <span id="quiz-mode-label">Start MCQ Quiz</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Class Switcher -->
+      <div class="flex md:hidden items-center gap-2 mt-4 pt-3 border-t border-white/15">
+        <button data-class="all" class="class-btn flex-1 py-1.5 rounded-lg text-xs font-semibold transition-all">All Classes</button>
+        <button data-class="11" class="class-btn flex-1 py-1.5 rounded-lg text-xs font-semibold transition-all">Class 11</button>
+        <button data-class="12" class="class-btn flex-1 py-1.5 rounded-lg text-xs font-semibold transition-all">Class 12</button>
+      </div>
+    </section>
+
+    <!-- Search & Filter Controls -->
+    <section id="filter-section" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm space-y-4">
+      <!-- Search + Secondary Dropdowns -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+        <div class="md:col-span-5 relative">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <input id="search-input" type="text" placeholder="Search question, formula, chapter, or keyword..." class="w-full pl-10 pr-9 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all" />
+          <button id="btn-clear-search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1" aria-label="Clear search">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <div class="md:col-span-3">
+          <select id="chapter-select" aria-label="Filter by Chapter" class="w-full px-3 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">All Chapters</option>
+          </select>
+        </div>
+
+        <div class="md:col-span-2">
+          <select id="type-select" aria-label="Filter by Question Type" class="w-full px-3 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">All Types</option>
+            <option value="MCQ">MCQ</option>
+            <option value="Short Answer">Short Answer</option>
+            <option value="Long Answer">Long Answer</option>
+            <option value="Numerical">Numerical</option>
+          </select>
+        </div>
+
+        <div class="md:col-span-2">
+          <select id="difficulty-select" aria-label="Filter by Difficulty" class="w-full px-3 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">All Levels</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Subject Pills & Utility Row -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+        <div id="subject-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0 self-end sm:self-auto">
+          <button id="btn-toggle-all" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            <i data-lucide="chevrons-down" class="w-3.5 h-3.5"></i>
+            <span id="toggle-all-text">Show All Answers</span>
+          </button>
+          <button id="btn-export-json" title="Export Custom Q&As" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>Export</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Results Header -->
+    <div id="results-bar" class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-1">
+      <span id="results-summary">Showing 0 questions</span>
+      <button id="btn-reset-filters" class="hidden text-indigo-600 dark:text-indigo-400 font-semibold hover:underline">Reset all filters</button>
+    </div>
+
+    <!-- Quiz Mode Container (Hidden by default) -->
+    <section id="quiz-container" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-7 shadow-sm space-y-5 animate-fade-slide">
+      <!-- Populated dynamically -->
+    </section>
+
+    <!-- Questions List -->
+    <section id="questions-list" class="space-y-4">
+      <!-- Populated dynamically -->
+    </section>
+
+  </main>
+
+  <!-- Add Custom Q&A Modal -->
+  <div id="add-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 w-full max-w-lg max-h-[90vh] overflow-y-auto shadow-xl p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold">Add New Question &amp; Answer</h3>
+        <button id="btn-close-add" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500" aria-label="Close modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="add-qa-form" class="space-y-3.5">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Class</label>
+            <select id="new-class" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">
+              <option value="11">Class 11</option>
+              <option value="12">Class 12</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Subject</label>
+            <select id="new-subject" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">
+              <option value="Physics">Physics</option>
+              <option value="Chemistry">Chemistry</option>
+              <option value="Mathematics">Mathematics</option>
+              <option value="Biology">Biology</option>
+              <option value="English">English</option>
+              <option value="Computer Science">Computer Science</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3">
+          <div class="col-span-1">
+            <label class="block text-xs font-semibold mb-1">Type</label>
+            <select id="new-type" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">
+              <option value="Short Answer">Short Answer</option>
+              <option value="Long Answer">Long Answer</option>
+              <option value="Numerical">Numerical</option>
+              <option value="MCQ">MCQ</option>
+            </select>
+          </div>
+          <div class="col-span-1">
+            <label class="block text-xs font-semibold mb-1">Marks</label>
+            <input id="new-marks" type="number" min="1" max="10" value="2" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800" />
+          </div>
+          <div class="col-span-1">
+            <label class="block text-xs font-semibold mb-1">Difficulty</label>
+            <select id="new-difficulty" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">
+              <option value="Easy">Easy</option>
+              <option value="Medium" selected>Medium</option>
+              <option value="Hard">Hard</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1">Chapter Name</label>
+          <input id="new-chapter" type="text" required placeholder="e.g., Laws of Motion" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1">Question</label>
+          <textarea id="new-question" rows="2" required placeholder="Write your question here..." class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800"></textarea>
+        </div>
+
+        <div id="mcq-fields" class="hidden space-y-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+          <div class="text-xs font-semibold text-indigo-600 dark:text-indigo-400">MCQ Options (Select the correct one)</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <input id="opt-0" type="text" placeholder="Option A" class="px-2.5 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900" />
+            <input id="opt-1" type="text" placeholder="Option B" class="px-2.5 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900" />
+            <input id="opt-2" type="text" placeholder="Option C" class="px-2.5 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900" />
+            <input id="opt-3" type="text" placeholder="Option D" class="px-2.5 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium mb-1">Correct Option</label>
+            <select id="opt-correct" class="w-full px-2.5 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+              <option value="0">Option A</option>
+              <option value="1">Option B</option>
+              <option value="2">Option C</option>
+              <option value="3">Option D</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1">Answer / Explanation</label>
+          <textarea id="new-answer" rows="3" required placeholder="Write step-by-step answer..." class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1">Key Formula / Exam Tip (Optional)</label>
+          <input id="new-formula" type="text" placeholder="e.g., F = m × a" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800" />
+        </div>
+
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="btn-cancel-add" class="px-4 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white">Save Question</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shadow-lg transition-all"></div>
+
+  <script>
+    // --- Built-in Class 11 & 12 Question & Answer Bank ---
+    const DEFAULT_QUESTIONS = [
+      // CLASS 11 - PHYSICS
+      {
+        id: '11-phy-1', cls: '11', subject: 'Physics', chapter: 'Units and Measurements',
+        type: 'MCQ', marks: 1, difficulty: 'Easy',
+        question: 'Which of the following is NOT a fundamental SI unit?',
+        options: ['Kelvin', 'Candela', 'Newton', 'Mole'],
+        correctOption: 2,
+        answer: 'Newton (N) is a derived SI unit of force (1 N = 1 kg·m/s²). The 7 fundamental SI units are metre, kilogram, second, ampere, kelvin, mole, and candela.',
+        keyFormula: '1 N = 1 kg·m·s⁻²'
+      },
+      {
+        id: '11-phy-2', cls: '11', subject: 'Physics', chapter: 'Laws of Motion',
+        type: 'Short Answer', marks: 3, difficulty: 'Medium',
+        question: 'State Newton\'s Second Law of Motion and derive F = ma from it.',
+        answer: 'Newton\'s Second Law states that the rate of change of linear momentum of a body is directly proportional to the applied external force and takes place in the direction of the force.\n\nDerivation:\nMomentum p = mv. By the law, F ∝ dp/dt = d(mv)/dt.\nFor a body of constant mass m: F = k · m(dv/dt) = k · ma.\nIn SI units, k = 1, so F = ma.',
+        keyFormula: 'F = dp/dt = ma'
+      },
+      {
+        id: '11-phy-3', cls: '11', subject: 'Physics', chapter: 'Gravitation',
+        type: 'Numerical', marks: 3, difficulty: 'Medium',
+        question: 'Find the acceleration due to gravity (g) at a height equal to the radius of the Earth (R) above the surface, given g on the surface is 9.8 m/s².',
+        answer: 'At height h above the Earth\'s surface:\ng\' = g × [R / (R + h)]²\n\nGiven h = R:\ng\' = 9.8 × [R / (R + R)]² = 9.8 × (1/2)² = 9.8 / 4 = 2.45 m/s².',
+        keyFormula: 'g\' = g · R² / (R + h)²'
+      },
+      {
+        id: '11-phy-4', cls: '11', subject: 'Physics', chapter: 'Thermodynamics',
+        type: 'Long Answer', marks: 5, difficulty: 'Hard',
+        question: 'State the First Law of Thermodynamics. Derive the relation Cp - Cv = R (Mayer\'s formula) for an ideal gas.',
+        answer: 'First Law of Thermodynamics: Heat supplied (ΔQ) to a system equals the sum of the increase in internal energy (ΔU) and external work done by the system (ΔW): ΔQ = ΔU + PΔV.\n\nDerivation of Cp - Cv = R for 1 mole of ideal gas:\n1. At constant volume (ΔV = 0): ΔQ = CvΔT = ΔU.\n2. At constant pressure: ΔQ = CpΔT = ΔU + PΔV.\n3. From ideal gas law PV = RT, at constant P: PΔV = RΔT.\n4. Substituting ΔU = CvΔT and PΔV = RΔT:\n   CpΔT = CvΔT + RΔT  ⇒  Cp - Cv = R.',
+        keyFormula: 'Cp - Cv = R'
+      },
+
+      // CLASS 11 - CHEMISTRY
+      {
+        id: '11-chem-1', cls: '11', subject: 'Chemistry', chapter: 'Structure of Atom',
+        type: 'MCQ', marks: 1, difficulty: 'Easy',
+        question: 'What is the maximum number of electrons that can be accommodated in a subshell with azimuthal quantum number l = 2?',
+        options: ['2', '6', '10', '14'],
+        correctOption: 2,
+        answer: 'l = 2 corresponds to the d-subshell, which has (2l + 1) = 5 orbitals. Since each orbital holds at most 2 electrons, total capacity = 5 × 2 = 10 electrons.',
+        keyFormula: 'Max electrons in subshell = 2(2l + 1)'
+      },
+      {
+        id: '11-chem-2', cls: '11', subject: 'Chemistry', chapter: 'Chemical Bonding',
+        type: 'Short Answer', marks: 3, difficulty: 'Medium',
+        question: 'Why does H₂O have a bent shape with a bond angle of 104.5° instead of a tetrahedral angle of 109.5°?',
+        answer: 'In H₂O, the central oxygen atom undergoes sp³ hybridisation with 2 bond pairs and 2 lone pairs of electrons.\nAccording to VSEPR theory, lone pair–lone pair (lp–lp) repulsion is greater than lone pair–bond pair (lp–bp) repulsion, which is greater than bond pair–bond pair (bp–bp) repulsion.\nThis extra repulsion from the two lone pairs pushes the two O–H bonds closer together, reducing the bond angle from 109.5° to 104.5° and giving a bent (V-shaped) geometry.',
+        keyFormula: 'Repulsion order: lp-lp > lp-bp > bp-bp'
+      },
+      {
+        id: '11-chem-3', cls: '11', subject: 'Chemistry', chapter: 'Some Basic Concepts of Chemistry',
+        type: 'Numerical', marks: 3, difficulty: 'Easy',
+        question: 'Calculate the molarity of a solution prepared by dissolving 4 g of NaOH in enough water to form 250 mL of solution. (Molar mass of NaOH = 40 g/mol)',
+        answer: 'Moles of NaOH = Mass / Molar mass = 4 g / 40 g·mol⁻¹ = 0.1 mol.\nVolume of solution = 250 mL = 0.250 L.\nMolarity (M) = Moles of solute / Volume in litres = 0.1 / 0.250 = 0.4 M (or 0.4 mol/L).',
+        keyFormula: 'M = (w × 1000) / (M_solute × V_mL)'
+      },
+      {
+        id: '11-chem-4', cls: '11', subject: 'Chemistry', chapter: 'Equilibrium',
+        type: 'Short Answer', marks: 2, difficulty: 'Medium',
+        question: 'State Le Chatelier\'s Principle. What happens to the synthesis of ammonia (N₂ + 3H₂ ⇌ 2NH₃, ΔH = -92.4 kJ) on increasing pressure?',
+        answer: 'Le Chatelier\'s Principle states that if a system at equilibrium is subjected to a change in concentration, temperature, or pressure, the equilibrium shifts in a direction that tends to counteract or minimize the effect of that change.\n\nIn N₂(g) + 3H₂(g) ⇌ 2NH₃(g), gaseous moles decrease from 4 to 2 in the forward direction. Increasing pressure shifts equilibrium forward, increasing the yield of NH₃.',
+        keyFormula: 'High P shifts equilibrium toward fewer gas moles'
+      },
+
+      // CLASS 11 - MATHEMATICS
+      {
+        id: '11-math-1', cls: '11', subject: 'Mathematics', chapter: 'Sets',
+        type: 'MCQ', marks: 1, difficulty: 'Easy',
+        question: 'If a set A has 4 elements, how many subsets does A have?',
+        options: ['8', '12', '16', '32'],
+        correctOption: 2,
+        answer: 'A set with n elements has 2ⁿ subsets. For n = 4, total subsets = 2⁴ = 16 (including the empty set and the set itself).',
+        keyFormula: 'n(P(A)) = 2ⁿ'
+      },
+      {
+        id: '11-math-2', cls: '11', subject: 'Mathematics', chapter: 'Permutations and Combinations',
+        type: 'Numerical', marks: 3, difficulty: 'Medium',
+        question: 'How many 4-digit numbers can be formed using the digits 1, 2, 3, 4, 5 if no digit is repeated?',
+        answer: 'Total available digits = 5 (non-zero).\nWe need to arrange 4 digits out of 5 without repetition:\nNumber of 4-digit numbers = ⁵P₄ = 5! / (5 - 4)! = 5 × 4 × 3 × 2 = 120.',
+        keyFormula: 'ⁿPᵣ = n! / (n - r)!'
+      },
+      {
+        id: '11-math-3', cls: '11', subject: 'Mathematics', chapter: 'Limits and Derivatives',
+        type: 'Short Answer', marks: 3, difficulty: 'Medium',
+        question: 'Evaluate: lim (x → 0) [ (sin 5x) / (sin 3x) ]',
+        answer: 'Divide numerator and denominator by x:\nlim (x → 0) [ (sin 5x / 5x) × 5 ] / [ (sin 3x / 3x) × 3 ]\nSince lim (θ → 0) (sin θ / θ) = 1:\n= (1 × 5) / (1 × 3) = 5/3.',
+        keyFormula: 'lim(θ→0) sin(θ)/θ = 1'
+      },
+      {
+        id: '11-math-4', cls: '11', subject: 'Mathematics', chapter: 'Straight Lines',
+        type: 'Short Answer', marks: 3, difficulty: 'Easy',
+        question: 'Find the equation of the line passing through (-2, 3) with slope -4.',
+        answer: 'Using point-slope form: y - y₁ = m(x - x₁)\nHere x₁ = -2, y₁ = 3, m = -4.\ny - 3 = -4(x - (-2))\ny - 3 = -4(x + 2) = -4x - 8\n4x + y + 5 = 0.',
+        keyFormula: 'y - y₁ = m(x - x₁)'
+      },
+
+      // CLASS 11 - BIOLOGY
+      {
+        id: '11-bio-1', cls: '11', subject: 'Biology', chapter: 'Cell: The Unit of Life',
+        type: 'MCQ', marks: 1, difficulty: 'Easy',
+        question: 'Which cell organelle is known as the "suicidal bag" of the cell?',
+        options: ['Ribosome', 'Lysosome', 'Golgi apparatus', 'Mitochondria'],
+        correctOption: 1,
+        answer: 'Lysosomes contain hydrolytic enzymes (hydrolases) capable of digesting carbohydrates, proteins, lipids, and nucleic acids. When a cell is damaged, lysosomes may burst and digest the cell itself.',
+        keyFormula: 'Lysosomes = Hydrolytic enzymes (acidic pH)'
+      },
+      {
+        id: '11-bio-2', cls: '11', subject: 'Biology', chapter: 'Photosynthesis in Higher Plants',
+        type: 'Short Answer', marks: 3, difficulty: 'Medium',
+        question: 'Give three differences between C₃ and C₄ plants.',
+        answer: '1. First stable product: 3-PGA (3-carbon) in C₃ plants; Oxaloacetic acid / OAA (4-carbon) in C₄ plants.\n2. Kranz anatomy: Absent in C₃ plants; Present in C₄ plants (e.g., maize, sugarcane).\n3. Photorespiration: High in C₃ plants; Negligible/absent in C₄ plants, making C₄ plants more efficient at high temperatures.',
+        keyFormula: 'C₃ → RuBisCO (3-PGA) | C₄ → PEPcase (OAA)'
+      },
+
+      // CLASS 11 - ENGLISH
+      {
+        id: '11-eng-1', cls: '11', subject: 'English', chapter: 'The Portrait of a Lady',
+        type: 'Short Answer', marks: 3, difficulty: 'Easy',
+        question: 'Mention three ways in which the author\'s grandmother spent her days after he grew up and went to university.',
+        answer: '1. She accepted her seclusion with resignation and rarely left her spinning-wheel.\n2. From sunrise to sunset she sat by her wheel spinning and reciting prayers.\n3. Only in the afternoon did she relax for half an hour to feed hundreds of sparrows with little bits of bread.',
+        keyFormula: 'Author: Khushwant Singh'
+      },
+
+      // CLASS 12 - PHYSICS
+      {
+        id: '12-phy-1', cls: '12', subject: 'Physics', chapter: 'Electric Charges and Fields',
+        type: 'MCQ', marks: 1, difficulty: 'Easy',
+        question: 'What is the SI unit of electric flux?',
+        options: ['N·m²/C', 'N/C', 'V/m', 'C·m'],
+        correctOption: 0,
+        answer: 'Electric flux Φ = E · A cosθ. Since E has unit N/C and area A has unit m², the SI unit of electric flux is N·m²/C (or V·m).',
+        keyFormula: 'Φ = E · A cosθ'
+      },
+      {
+        id: '12-phy-2', cls: '12', subject: 'Physics', chapter: 'Current Electricity',
+        type: 'Numerical', marks: 3, difficulty: 'Medium',
+        question: 'A wire of resistance 10 Ω is stretched to double its original length. What will be its new resistance?',
+        answer: 'Volume V = A·L remains constant when stretched. If length becomes L\' = 2L, the cross-sectional area becomes A\' = A/2.\nNew resistance R\' = ρ(L\'/A\') = ρ(2L / (A/2)) = 4 · ρ(L/A) = 4R.\nTherefore, R\' = 4 × 10 Ω = 40 Ω.',
+        keyFormula: 'R\' = n²R (when stretched n times)'
+      },
+      {
+        id: '12-phy-3', cls: '12', subject: 'Physics', chapter: 'Ray Optics and Optical Instruments',
+        type: 'Long Answer', marks: 5, difficulty: 'Hard',
+        question: 'State the Lens Maker\'s Formula and derive it for a thin convex lens.',
+        answer: 'Lens Maker\'s Formula: 1/f = (n₂/n₁ - 1)(1/R₁ - 1/R₂), or in air: 1/f = (n - 1)(1/R₁ - 1/R₂).\n\nDerivation:\n1. Refraction at first spherical surface (radius R₁): n₂/v₁ - n₁/u = (n₂ - n₁)/R₁.\n2. Image I₁ acts as virtual object for second surface (radius R₂): n₁/v - n₂/v₁ = (n₁ - n₂)/R₂.\n3. Adding both equations:\n   n₁(1/v - 1/u) = (n₂ - n₁)(1/R₁ - 1/R₂)\n4. Dividing by n₁ and using 1/v - 1/u = 1/f:\n   1/f = (n₂/n₁ - 1)(1/R₁ - 1/R₂).',
+        keyFormula: '1/f = (n - 1)(1/R₁ - 1/R₂)'
+      },
+      {
+        id: '12-phy-4', cls: '12', subject: 'Physics', chapter: 'Dual Nature of Radiation and Matter',
+        type: 'Short Answer', marks: 2, difficulty: 'Medium',
+        question: 'Define work function and threshold frequency in photoelectric effect.',
+        answer: 'Work Function (φ₀): The minimum amount of energy required by an electron to just escape from a metal surface without any kinetic energy. Measured in eV.\nThreshold Frequency (ν₀): The minimum frequency of incident radiation below which no photoelectric emission takes place, regardless of intensity.',
+        keyFormula: 'φ₀ = hν₀'
+      },
+
+      // CLASS 12 - CHEMISTRY
+      {
+        id: '12-chem-1', cls: '12', subject: 'Chemistry', chapter: 'Solutions',
+        type: 'MCQ', marks: 1, difficulty: 'Medium',
+        question: 'Which of the following colligative properties is best suited to determine the molar mass of macromolecules like proteins?',
+        options: ['Relative lowering of vapour pressure', 'Elevation in boiling point', 'Depression in freezing point', 'Osmotic pressure'],
+        correctOption: 3,
+        answer: 'Osmotic pressure (π) is measured at room temperature (preventing protein denaturation) and has a large measurable magnitude even for very dilute solutions of high-molar-mass polymers.',
+        keyFormula: 'π = CRT'
+      },
+      {
+        id: '12-chem-2', cls: '12', subject: 'Chemistry', chapter: 'Chemical Kinetics',
+        type: 'Numerical', marks: 3, difficulty: 'Medium',
+        question: 'A first-order reaction has a rate constant k = 1.15 × 10⁻³ s⁻¹. How long will 5 g of this reactant take to reduce to 3 g?',
+        answer: 'For a first-order reaction:\nt = (2.303 / k) log([R]₀ / [R])\n\nGiven: k = 1.15 × 10⁻³ s⁻¹, [R]₀ = 5 g, [R] = 3 g.\nt = (2.303 / 1.15 × 10⁻³) × log(5/3)\n= 2002.6 × log(1.667)\n= 2002.6 × 0.2218 ≈ 444.2 seconds.',
+        keyFormula: 't = (2.303/k) log([R]₀/[R])'
+      },
+      {
+        id: '12-chem-3', cls: '12', subject: 'Chemistry', chapter: 'Electrochemistry',
+        type: 'Short Answer', marks: 3, difficulty: 'Medium',
+        question: 'State Kohlrausch\'s law of independent migration of ions and write one application.',
+        answer: 'Kohlrausch\'s Law: The limiting molar conductivity (Λ°m) of an electrolyte can be represented as the sum of the individual contributions of its anion and cation.\nFor AₓBᵧ: Λ°m = x·λ°(Aʸ⁺) + y·λ°(Bˣ⁻).\n\nApplication: It is used to calculate Λ°m for weak electrolytes (like CH₃COOH) from strong electrolytes, and to find their degree of dissociation (α = Λm / Λ°m).',
+        keyFormula: 'Λ°m(CH₃COOH) = Λ°m(CH₃COONa) + Λ°m(HCl) - Λ°m(NaCl)'
+      },
+      {
+        id: '12-chem-4', cls: '12', subject: 'Chemistry', chapter: 'Coordination Compounds',
+        type: 'Short Answer', marks: 2, difficulty: 'Easy',
+        question: 'Write the IUPAC name of [Co(NH₃)₅Cl]Cl₂.',
+        answer: 'Ligands in alphabetical order: ammine (5 = penta), chlorido (1).\nOxidation state of Co: x + 5(0) + (-1) + 2(-1) = 0 ⇒ x = +3.\nIUPAC Name: Pentaamminechloridocobalt(III) chloride.',
+        keyFormula: 'Ligands alphabetical → Central metal(Oxidation state) → Counter ion'
+      },
+
+      // CLASS 12 - MATHEMATICS
+      {
+        id: '12-math-1', cls: '12', subject: 'Mathematics', chapter: 'Matrices and Determinants',
+        type: 'MCQ', marks: 1, difficulty: 'Easy',
+        question: 'If A is a square matrix of order 3 and |A| = 5, then what is the value of |adj A|?',
+        options: ['5', '15', '25', '125'],
+        correctOption: 2,
+        answer: 'For any square matrix A of order n, |adj A| = |A|ⁿ⁻¹. Here n = 3 and |A| = 5, so |adj A| = 5³⁻¹ = 5² = 25.',
+        keyFormula: '|adj A| = |A|ⁿ⁻¹'
+      },
+      {
+        id: '12-math-2', cls: '12', subject: 'Mathematics', chapter: 'Integrals',
+        type: 'Numerical', marks: 3, difficulty: 'Medium',
+        question: 'Evaluate the definite integral: ∫₀^(π/2) [ sin²x / (sin²x + cos²x) ] dx',
+        answer: 'Using the identity sin²x + cos²x = 1:\nI = ∫₀^(π/2) (sin²x / 1) dx = ∫₀^(π/2) sin²x dx.\n\nUsing King\'s property (∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx):\nI = ∫₀^(π/2) cos²x dx.\n\nAdding both:\n2I = ∫₀^(π/2) (sin²x + cos²x) dx = ∫₀^(π/2) 1 dx = π/2.\nTherefore, I = π/4.',
+        keyFormula: '∫₀ᵃ f(x)dx = ∫₀ᵃ f(a-x)dx'
+      },
+      {
+        id: '12-math-3', cls: '12', subject: 'Mathematics', chapter: 'Continuity and Differentiability',
+        type: 'Short Answer', marks: 3, difficulty: 'Medium',
+        question: 'Find dy/dx if y = xˣ (for x > 0).',
+        answer: 'Take natural logarithm on both sides:\nln y = x ln x\n\nDifferentiate with respect to x:\n(1/y)(dy/dx) = x(1/x) + ln x(1) = 1 + ln x\ndy/dx = y(1 + ln x) = xˣ(1 + ln x).',
+        keyFormula: 'd/dx (xˣ) = xˣ(1 + ln x)'
+      },
+      {
+        id: '12-math-4', cls: '12', subject: 'Mathematics', chapter: 'Vectors and 3D Geometry',
+        type: 'Short Answer', marks: 2, difficulty: 'Easy',
+        question: 'Find the angle between vectors a = î + ĵ - k̂ and b = î - ĵ + k̂.',
+        answer: 'a · b = (1)(1) + (1)(-1) + (-1)(1) = 1 - 1 - 1 = -1.\n|a| = √(1² + 1² + (-1)²) = √3.\n|b| = √(1² + (-1)² + 1²) = √3.\ncos θ = (a · b) / (|a||b|) = -1 / (√3 × √3) = -1/3.\nθ = cos⁻¹(-1/3).',
+        keyFormula: 'cos θ = (a · b) / (|a| |b|)'
+      },
+
+      // CLASS 12 - BIOLOGY
+      {
+        id: '12-bio-1', cls: '12', subject: 'Biology', chapter: 'Molecular Basis of Inheritance',
+        type: 'MCQ', marks: 1, difficulty: 'Easy',
+        question: 'Which enzyme is responsible for joining Okazaki fragments on the lagging strand during DNA replication?',
+        options: ['DNA helicase', 'DNA polymerase III', 'DNA ligase', 'RNA primase'],
+        correctOption: 2,
+        answer: 'DNA ligase catalyzes the formation of phosphodiester bonds between adjacent nucleotides, joining the discontinuous Okazaki fragments into a continuous strand.',
+        keyFormula: 'Okazaki fragments → joined by DNA ligase'
+      },
+      {
+        id: '12-bio-2', cls: '12', subject: 'Biology', chapter: 'Principles of Inheritance and Variation',
+        type: 'Long Answer', marks: 5, difficulty: 'Medium',
+        question: 'Explain Mendel\'s Law of Independent Assortment with a dihybrid cross example.',
+        answer: 'Law of Independent Assortment: When two pairs of traits are combined in a hybrid, segregation of one pair of characters is independent of the other pair of characters.\n\nExample (Pea plant):\nCross Yellow Round (YYRR) × Green Wrinkled (yyrr).\nF₁ generation: All Yellow Round (YyRr).\nOn selfing F₁ (YyRr × YyRr), 4 types of gametes are formed (YR, Yr, yR, yr), giving an F₂ phenotypic ratio of 9 : 3 : 3 : 1:\n• 9 Yellow Round\n• 3 Yellow Wrinkled\n• 3 Green Round\n• 1 Green Wrinkled.',
+        keyFormula: 'Dihybrid F₂ Phenotypic Ratio = 9:3:3:1'
+      },
+      {
+        id: '12-bio-3', cls: '12', subject: 'Biology', chapter: 'Biotechnology: Principles and Processes',
+        type: 'Short Answer', marks: 3, difficulty: 'Medium',
+        question: 'What are the three main steps of Polymerase Chain Reaction (PCR)?',
+        answer: '1. Denaturation (~94°C): Double-stranded DNA is heated to separate into two single strands.\n2. Annealing (~50–60°C): Two sets of primers bind to the complementary regions of the single-stranded DNA.\n3. Extension (~72°C): Thermostable Taq polymerase (from Thermus aquaticus) extends the primers using dNTPs to synthesize new DNA strands.',
+        keyFormula: 'Denaturation → Annealing → Extension (Taq polymerase)'
+      },
+
+      // CLASS 12 - ENGLISH
+      {
+        id: '12-eng-1', cls: '12', subject: 'English', chapter: 'The Last Lesson',
+        type: 'Short Answer', marks: 3, difficulty: 'Easy',
+        question: 'What did M. Hamel say about the French language in his last lesson?',
+        answer: 'M. Hamel called French the most beautiful, clearest, and most logical language in the world. He urged the villagers and students to guard it among themselves and never forget it, saying that when a people are enslaved, as long as they hold fast to their language, it is as if they had the key to their prison.',
+        keyFormula: 'Author: Alphonse Daudet | Theme: Linguistic chauvinism'
+      }
+    ];
+
+    // --- State Management ---
+    const STORAGE_KEYS = {
+      THEME: 'vv_theme',
+      BOOKMARKS: 'vv_bookmarks',
+      MASTERED: 'vv_mastered',
+      CUSTOM_QS: 'vv_custom_qs'
+    };
+
+    function safeLoad(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSave(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {}
+    }
+
+    const state = {
+      cls: 'all',
+      subject: 'all',
+      chapter: 'all',
+      type: 'all',
+      difficulty: 'all',
+      search: '',
+      onlyBookmarks: false,
+      showAllAnswers: false,
+      quizMode: false,
+      quizIndex: 0,
+      quizScore: 0,
+      quizAnswered: {}, // id -> selectedOptionIndex
+      openAnswers: new Set(),
+      bookmarks: new Set(safeLoad(STORAGE_KEYS.BOOKMARKS, [])),
+      mastered: new Set(safeLoad(STORAGE_KEYS.MASTERED, [])),
+      customQuestions: safeLoad(STORAGE_KEYS.CUSTOM_QS, []),
+      mcqSelections: {} // card id -> chosen option index
+    };
+
+    function getAllQuestions() {
+      return [...state.customQuestions, ...DEFAULT_QUESTIONS];
+    }
+
+    function getFilteredQuestions() {
+      const q = state.search.trim().toLowerCase();
+      return getAllQuestions().filter(item => {
+        if (state.cls !== 'all' && item.cls !== state.cls) return false;
+        if (state.subject !== 'all' && item.subject !== state.subject) return false;
+        if (state.chapter !== 'all' && item.chapter !== state.chapter) return false;
+        if (state.type !== 'all' && item.type !== state.type) return false;
+        if (state.difficulty !== 'all' && item.difficulty !== state.difficulty) return false;
+        if (state.onlyBookmarks && !state.bookmarks.has(item.id)) return false;
+        if (q) {
+          const hay = `${item.question} ${item.answer} ${item.chapter} ${item.subject} ${item.keyFormula || ''}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    // --- UI Helpers ---
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function subjectBadgeColor(subj) {
+      const map = {
+        'Physics': 'bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300',
+        'Chemistry': 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300',
+        'Mathematics': 'bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300',
+        'Biology': 'bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300',
+        'English': 'bg-rose-100 text-rose-800 dark:bg-rose-900/40 dark:text-rose-300',
+        'Computer Science': 'bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300'
+      };
+      return map[subj] || 'bg-slate-100 text-slate-800 dark:bg-slate-800 dark:text-slate-300';
+    }
+
+    function diffBadgeColor(diff) {
+      if (diff === 'Easy') return 'text-emerald-600 dark:text-emerald-400';
+      if (diff === 'Medium') return 'text-amber-600 dark:text-amber-400';
+      return 'text-rose-600 dark:text-rose-400';
+    }
+
+    // --- Render Functions ---
+    function renderClassButtons() {
+      document.querySelectorAll('.class-btn').forEach(btn => {
+        const active = btn.dataset.class === state.cls;
+        const isMobile = btn.closest('.md\\:hidden') !== null;
+        if (isMobile) {
+          btn.className = `class-btn flex-1 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+            active ? 'bg-white text-indigo-700 shadow-sm' : 'bg-white/15 text-white hover:bg-white/25'
+          }`;
+        } else {
+          btn.className = `class-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+            active ? 'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-sm' : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
+          }`;
+        }
+      });
+    }
+
+    function renderSubjectTabs() {
+      const allQs = getAllQuestions();
+      const subjects = ['all', ...new Set(allQs.map(q => q.subject))];
+      const container = document.getElementById('subject-tabs');
+      container.innerHTML = subjects.map(subj => {
+        const active = state.subject === subj;
+        const label = subj === 'all' ? 'All Subjects' : subj;
+        return `<button data-subject="${escapeHtml(subj)}" class="subj-tab shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all ${
+          active
+            ? 'bg-indigo-600 text-white shadow-sm'
+            : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
+        }">${escapeHtml(label)}</button>`;
+      }).join('');
+
+      container.querySelectorAll('.subj-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.subject = btn.dataset.subject;
+          state.chapter = 'all';
+          state.quizIndex = 0;
+          render();
+        });
+      });
+    }
+
+    function renderChapterDropdown() {
+      const select = document.getElementById('chapter-select');
+      const relevant = getAllQuestions().filter(q =>
+        (state.cls === 'all' || q.cls === state.cls) &&
+        (state.subject === 'all' || q.subject === state.subject)
+      );
+      const chapters = [...new Set(relevant.map(q => q.chapter))].sort();
+      select.innerHTML = `<option value="all">All Chapters (${chapters.length})</option>` +
+        chapters.map(c => `<option value="${escapeHtml(c)}" ${state.chapter === c ? 'selected' : ''}>${escapeHtml(c)}</option>`).join('');
+    }
+
+    function renderProgress() {
+      const total = getAllQuestions().length;
+      const mastered = state.mastered.size;
+      const pct = total > 0 ? Math.round((mastered / total) * 100) : 0;
+      document.getElementById('mastered-count').textContent = mastered;
+      document.getElementById('total-count').textContent = total;
+      document.getElementById('mastered-bar').style.width = `${pct}%`;
+      document.getElementById('bookmark-count').textContent = state.bookmarks.size;
+
+      const bmBtn = document.getElementById('btn-bookmarks-filter');
+      if (state.onlyBookmarks) {
+        bmBtn.classList.add('ring-2', 'ring-amber-400', 'bg-amber-50', 'dark:bg-amber-900/20');
+      } else {
+        bmBtn.classList.remove('ring-2', 'ring-amber-400', 'bg-amber-50', 'dark:bg-amber-900/20');
+      }
+    }
+
+    function renderQuizMode(filtered) {
+      const quizEl = document.getElementById('quiz-container');
+      const listEl = document.getElementById('questions-list');
+      const toggleAllBtn = document.getElementById('btn-toggle-all');
+      const quizBtnLabel = document.getElementById('quiz-mode-label');
+
+      if (!state.quizMode) {
+        quizEl.classList.add('hidden');
+        listEl.classList.remove('hidden');
+        toggleAllBtn.classList.remove('hidden');
+        quizBtnLabel.textContent = 'Start MCQ Quiz';
+        return;
+      }
+
+      quizBtnLabel.textContent = 'Exit Quiz Mode';
+      listEl.classList.add('hidden');
+      toggleAllBtn.classList.add('hidden');
+      quizEl.classList.remove('hidden');
+
+      const mcqs = filtered.filter(q => q.type === 'MCQ' && Array.isArray(q.options));
+      if (mcqs.length === 0) {
+        quizEl.innerHTML = `
+          <div class="text-center py-8 space-y-3">
+            <p class="text-sm font-medium text-slate-500 dark:text-slate-400">No MCQs match your current filters.</p>
+            <button id="btn-exit-quiz-empty" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold">Back to Q&amp;A List</button>
+          </div>`;
+        document.getElementById('btn-exit-quiz-empty').addEventListener('click', () => {
+          state.quizMode = false;
+          render();
+        });
+        return;
+      }
+
+      if (state.quizIndex >= mcqs.length) state.quizIndex = 0;
+      const item = mcqs[state.quizIndex];
+      const chosen = state.quizAnswered[item.id];
+      const hasAnswered = chosen !== undefined;
+
+      quizEl.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300">
+              Question ${state.quizIndex + 1} of ${mcqs.length}
+            </span>
+            <span class="text-xs font-medium text-slate-500">Class ${escapeHtml(item.cls)} • ${escapeHtml(item.subject)}</span>
+          </div>
+          <div class="text-xs font-bold text-emerald-600 dark:text-emerald-400">
+            Score: ${state.quizScore} / ${Object.keys(state.quizAnswered).length}
+          </div>
+        </div>
+
+        <h3 class="text-base sm:text-lg font-semibold leading-snug">${escapeHtml(item.question)}</h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          ${item.options.map((opt, idx) => {
+            let cls = 'border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-indigo-500 bg-slate-50 dark:bg-slate-800/60';
+            if (hasAnswered) {
+              if (idx === item.correctOption) {
+                cls = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-900/30 text-emerald-800 dark:text-emerald-200 font-semibold';
+              } else if (idx === chosen) {
+                cls = 'border-rose-500 bg-rose-50 dark:bg-rose-900/30 text-rose-800 dark:text-rose-200';
+              } else {
+                cls = 'border-slate-200 dark:border-slate-800 opacity-60';
+              }
+            }
+            const letter = String.fromCharCode(65 + idx);
+            return `
+              <button data-opt="${idx}" ${hasAnswered ? 'disabled' : ''} class="quiz-opt text-left px-4 py-3 rounded-xl border text-sm transition-all flex items-center gap-2.5 ${cls}">
+                <span class="w-6 h-6 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-xs font-bold shrink-0">${letter}</span>
+                <span>${escapeHtml(opt)}</span>
+              </button>`;
+          }).join('')}
+        </div>
+
+        ${hasAnswered ? `
+          <div class="p-4 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-100 dark:border-indigo-900/60 text-sm space-y-1.5">
+            <div class="font-semibold text-indigo-700 dark:text-indigo-300">Explanation:</div>
+            <p class="text-slate-700 dark:text-slate-300 whitespace-pre-line">${escapeHtml(item.answer)}</p>
+          </div>
+        ` : ''}
+
+        <div class="flex items-center justify-between pt-2">
+          <button id="btn-quiz-prev" ${state.quizIndex === 0 ? 'disabled' : ''} class="px-4 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 disabled:opacity-40 hover:bg-slate-100 dark:hover:bg-slate-800">Previous</button>
+          <button id="btn-quiz-next" class="px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white">
+            ${state.quizIndex === mcqs.length - 1 ? 'Restart Quiz' : 'Next Question'}
+          </button>
+        </div>
+      `;
+
+      quizEl.querySelectorAll('.quiz-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (state.quizAnswered[item.id] !== undefined) return;
+          const idx = Number(btn.dataset.opt);
+          state.quizAnswered[item.id] = idx;
+          if (idx === item.correctOption) state.quizScore++;
+          renderQuizMode(filtered);
+        });
+      });
+
+      document.getElementById('btn-quiz-prev').addEventListener('click', () => {
+        if (state.quizIndex > 0) {
+          state.quizIndex--;
+          renderQuizMode(filtered);
+        }
+      });
+
+      document.getElementById('btn-quiz-next').addEventListener('click', () => {
+        if (state.quizIndex === mcqs.length - 1) {
+          state.quizIndex = 0;
+          state.quizScore = 0;
+          state.quizAnswered = {};
+          showToast('Quiz restarted!');
+        } else {
+          state.quizIndex++;
+        }
+        renderQuizMode(filtered);
+      });
+    }
+
+    function renderQuestionsList(filtered) {
+      const listEl = document.getElementById('questions-list');
+      const summaryEl = document.getElementById('results-summary');
+      const resetBtn = document.getElementById('btn-reset-filters');
+
+      const hasFilter = state.cls !== 'all' || state.subject !== 'all' || state.chapter !== 'all' ||
+                        state.type !== 'all' || state.difficulty !== 'all' || state.search !== '' || state.onlyBookmarks;
+      resetBtn.classList.toggle('hidden', !hasFilter);
+      summaryEl.textContent = `Showing ${filtered.length} ${filtered.length === 1 ? 'question' : 'questions'}`;
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = `
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-10 text-center space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center mx-auto text-slate-400">
+              <i data-lucide="search-x" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-base font-bold">No matching questions found</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 max-w-sm mx-auto">Try clearing your search or switching class/subject filters, or add your own custom question.</p>
+          </div>`;
+        lucide.createIcons();
+        return;
+      }
+
+      listEl.innerHTML = filtered.map((item, index) => {
+        const isOpen = state.showAllAnswers || state.openAnswers.has(item.id);
+        const isBookmarked = state.bookmarks.has(item.id);
+        const isMastered = state.mastered.has(item.id);
+        const isMcq = item.type === 'MCQ' && Array.isArray(item.options);
+        const selectedOpt = state.mcqSelections[item.id];
+
+        return `
+          <article class="bg-white dark:bg-slate-900 rounded-2xl border ${isMastered ? 'border-emerald-300 dark:border-emerald-800/70' : 'border-slate-200 dark:border-slate-800'} p-4 sm:p-5 shadow-sm transition-all animate-fade-slide">
+            <!-- Card Header -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900">Class ${escapeHtml(item.cls)}</span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold ${subjectBadgeColor(item.subject)}">${escapeHtml(item.subject)}</span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${escapeHtml(item.chapter)}</span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-medium border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300">${escapeHtml(item.type)} • ${escapeHtml(item.marks)}M</span>
+                <span class="text-[11px] font-semibold ${diffBadgeColor(item.difficulty)} ml-1">${escapeHtml(item.difficulty)}</span>
+              </div>
+
+              <div class="flex items-center gap-1.5">
+                <button data-action="master" data-id="${escapeHtml(item.id)}" title="${isMastered ? 'Marked as Mastered' : 'Mark as Mastered'}" class="card-action inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition-colors ${
+                  isMastered
+                    ? 'bg-emerald-50 border-emerald-200 text-emerald-700 dark:bg-emerald-900/30 dark:border-emerald-800 dark:text-emerald-300'
+                    : 'border-slate-200 dark:border-slate-700 text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800'
+                }">
+                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                  <span>${isMastered ? 'Mastered' : 'Master'}</span>
+                </button>
+                <button data-action="bookmark" data-id="${escapeHtml(item.id)}" title="Save Bookmark" class="card-action p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                  <i data-lucide="bookmark" class="w-3.5 h-3.5 ${isBookmarked ? 'fill-amber-400 text-amber-500' : 'text-slate-400'}"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Question Text -->
+            <h3 class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white leading-relaxed mb-3">
+              <span class="text-indigo-600 dark:text-indigo-400 mr-1.5">Q${index + 1}.</span>${escapeHtml(item.question)}
+            </h3>
+
+            <!-- Interactive MCQ Options -->
+            ${isMcq ? `
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-3">
+                ${item.options.map((opt, oIdx) => {
+                  let optStyle = 'border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/50 hover:border-indigo-400';
+                  if (selectedOpt !== undefined) {
+                    if (oIdx === item.correctOption) {
+                      optStyle = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-900/30 text-emerald-800 dark:text-emerald-200 font-semibold';
+                    } else if (oIdx === selectedOpt) {
+                      optStyle = 'border-rose-500 bg-rose-50 dark:bg-rose-900/30 text-rose-800 dark:text-rose-200';
+                    }
+                  }
+                  return `
+                    <button data-action="mcq" data-id="${escapeHtml(item.id)}" data-opt="${oIdx}" class="card-action text-left px-3 py-2 rounded-xl border text-xs sm:text-sm transition-all flex items-center gap-2 ${optStyle}">
+                      <span class="w-5 h-5 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-[11px] font-bold shrink-0">${String.fromCharCode(65 + oIdx)}</span>
+                      <span>${escapeHtml(opt)}</span>
+                    </button>`;
+                }).join('')}
+              </div>
+            ` : ''}
+
+            <!-- Answer Toggle & Body -->
+            <div class="flex items-center justify-between pt-1">
+              <button data-action="toggle-ans" data-id="${escapeHtml(item.id)}" class="card-action inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300">
+                <i data-lucide="${isOpen ? 'eye-off' : 'eye'}" class="w-3.5 h-3.5"></i>
+                <span>${isOpen ? 'Hide Answer' : 'Show Answer & Explanation'}</span>
+              </button>
+              <button data-action="copy" data-id="${escapeHtml(item.id)}" class="card-action inline-flex items-center gap-1 text-[11px] text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy Q&amp;A</span>
+              </button>
+            </div>
+
+            ${isOpen ? `
+              <div class="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2.5 animate-fade-slide">
+                <div class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 whitespace-pre-line leading-relaxed bg-slate-50 dark:bg-slate-800/60 p-3.5 rounded-xl border border-slate-200/70 dark:border-slate-700/70">${escapeHtml(item.answer)}</div>
+                ${item.keyFormula ? `
+                  <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200/80 dark:border-amber-800/60 text-xs font-medium text-amber-800 dark:text-amber-300">
+                    <i data-lucide="lightbulb" class="w-3.5 h-3.5 shrink-0"></i>
+                    <span><strong>Key Formula / Tip:</strong> ${escapeHtml(item.keyFormula)}</span>
+                  </div>
+                ` : ''}
+              </div>
+            ` : ''}
+          </article>`;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function render() {
+      const filtered = getFilteredQuestions();
+      renderClassButtons();
+      renderSubjectTabs();
+      renderChapterDropdown();
+      renderProgress();
+      renderQuizMode(filtered);
+      renderQuestionsList(filtered);
+      lucide.createIcons();
+    }
+
+    // --- Event Delegation & Listeners ---
+    document.getElementById('questions-list').addEventListener('click', (e) => {
+      const btn = e.target.closest('.card-action');
+      if (!btn) return;
+      const action = btn.dataset.action;
+      const id = btn.dataset.id;
+
+      if (action === 'toggle-ans') {
+        if (state.openAnswers.has(id)) state.openAnswers.delete(id);
+        else state.openAnswers.add(id);
+        render();
+      } else if (action === 'bookmark') {
+        if (state.bookmarks.has(id)) {
+          state.bookmarks.delete(id);
+          showToast('Removed from Saved');
+        } else {
+          state.bookmarks.add(id);
+          showToast('Saved to Bookmarks');
+        }
+        safeSave(STORAGE_KEYS.BOOKMARKS, [...state.bookmarks]);
+        render();
+      } else if (action === 'master') {
+        if (state.mastered.has(id)) state.mastered.delete(id);
+        else state.mastered.add(id);
+        safeSave(STORAGE_KEYS.MASTERED, [...state.mastered]);
+        render();
+      } else if (action === 'mcq') {
+        const optIdx = Number(btn.dataset.opt);
+        state.mcqSelections[id] = optIdx;
+        state.openAnswers.add(id);
+        render();
+      } else if (action === 'copy') {
+        const item = getAllQuestions().find(q => q.id === id);
+        if (!item) return;
+        const text = `Q: ${item.question}\n\nAns: ${item.answer}${item.keyFormula ? '\nKey: ' + item.keyFormula : ''}`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast('Q&A copied!')).catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+      }
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('Q&A copied!'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    document.querySelectorAll('.class-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.cls = btn.dataset.class;
+        state.chapter = 'all';
+        state.quizIndex = 0;
+        render();
+      });
+    });
+
+    const searchInput = document.getElementById('search-input');
+    const clearSearchBtn = document.getElementById('btn-clear-search');
+    searchInput.addEventListener('input', (e) => {
+      state.search = e.target.value;
+      clearSearchBtn.classList.toggle('hidden', !state.search);
+      render();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      state.search = '';
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      render();
+    });
+
+    document.getElementById('chapter-select').addEventListener('change', (e) => {
+      state.chapter = e.target.value;
+      render();
+    });
+
+    document.getElementById('type-select').addEventListener('change', (e) => {
+      state.type = e.target.value;
+      render();
+    });
+
+    document.getElementById('difficulty-select').addEventListener('change', (e) => {
+      state.difficulty = e.target.value;
+      render();
+    });
+
+    document.getElementById('btn-bookmarks-filter').addEventListener('click', () => {
+      state.onlyBookmarks = !state.onlyBookmarks;
+      render();
+    });
+
+    document.getElementById('btn-toggle-all').addEventListener('click', () => {
+      state.showAllAnswers = !state.showAllAnswers;
+      document.getElementById('toggle-all-text').textContent = state.showAllAnswers ? 'Hide All Answers' : 'Show All Answers';
+      render();
+    });
+
+    document.getElementById('btn-quiz-mode').addEventListener('click', () => {
+      state.quizMode = !state.quizMode;
+      render();
+    });
+
+    document.getElementById('btn-reset-filters').addEventListener('click', () => {
+      state.cls = 'all';
+      state.subject = 'all';
+      state.chapter = 'all';
+      state.type = 'all';
+      state.difficulty = 'all';
+      state.search = '';
+      state.onlyBookmarks = false;
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      document.getElementById('type-select').value = 'all';
+      document.getElementById('difficulty-select').value = 'all';
+      render();
+    });
+
+    // --- Export JSON ---
+    document.getElementById('btn-export-json').addEventListener('click', () => {
+      const data = JSON.stringify(getFilteredQuestions(), null, 2);
+      const blob = new Blob([data], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `class_11_12_qa_export.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Exported filtered Q&As as JSON!');
+    });
+
+    // --- Add Q&A Modal ---
+    const addModal = document.getElementById('add-modal');
+    const newTypeSelect = document.getElementById('new-type');
+    const mcqFields = document.getElementById('mcq-fields');
+
+    newTypeSelect.addEventListener('change', () => {
+      mcqFields.classList.toggle('hidden', newTypeSelect.value !== 'MCQ');
+    });
+
+    function closeAddModal() {
+      addModal.classList.add('hidden');
+    }
+
+    document.getElementById('btn-open-add').addEventListener('click', () => addModal.classList.remove('hidden'));
+    document.getElementById('btn-close-add').addEventListener('click', closeAddModal);
+    document.getElementById('btn-cancel-add').addEventListener('click', closeAddModal);
+
+    document.getElementById('add-qa-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const type = newTypeSelect.value;
+      const newItem = {
+        id: 'custom-' + Date.now(),
+        cls: document.getElementById('new-class').value,
+        subject: document.getElementById('new-subject').value,
+        chapter: document.getElementById('new-chapter').value.trim(),
+        type,
+        marks: Number(document.getElementById('new-marks').value) || 2,
+        difficulty: document.getElementById('new-difficulty').value,
+        question: document.getElementById('new-question').value.trim(),
+        answer: document.getElementById('new-answer').value.trim(),
+        keyFormula: document.getElementById('new-formula').value.trim()
+      };
+
+      if (type === 'MCQ') {
+        newItem.options = [
+          document.getElementById('opt-0').value.trim() || 'Option A',
+          document.getElementById('opt-1').value.trim() || 'Option B',
+          document.getElementById('opt-2').value.trim() || 'Option C',
+          document.getElementById('opt-3').value.trim() || 'Option D'
+        ];
+        newItem.correctOption = Number(document.getElementById('opt-correct').value) || 0;
+      }
+
+      state.customQuestions.unshift(newItem);
+      safeSave(STORAGE_KEYS.CUSTOM_QS, state.customQuestions);
+      e.target.reset();
+      mcqFields.classList.add('hidden');
+      closeAddModal();
+      showToast('New Question & Answer added!');
+      render();
+    });
+
+    // --- Dark Mode ---
+    function applyTheme(dark) {
+      document.documentElement.classList.toggle('dark', dark);
+      safeSave(STORAGE_KEYS.THEME, dark ? 'dark' : 'light');
+    }
+
+    document.getElementById('btn-theme').addEventListener('click', () => {
+      applyTheme(!document.documentElement.classList.contains('dark'));
+    });
+
+    // Init
+    (function init() {
+      const savedTheme = safeLoad(STORAGE_KEYS.THEME, 'light');
+      if (savedTheme === 'dark') document.documentElement.classList.add('dark');
+      render();
+    })();
+  </script>
+</body>
+</html>
